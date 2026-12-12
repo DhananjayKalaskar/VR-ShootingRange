@@ -1,0 +1,22 @@
+{
+  "name": "VRRange.UI",
+  "rootNamespace": "VRRange.UI",
+  "references": [
+    "VRRange.Core",
+    "VRRange.Interaction",
+    "VRRange.Weapons",
+    "VRRange.Targets",
+    "VRRange.Networking",
+    "Unity.TextMeshPro",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "VRRange.Targets",
+  "rootNamespace": "VRRange.Targets",
+  "references": [
+    "VRRange.Core",
+    "VRRange.Weapons",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

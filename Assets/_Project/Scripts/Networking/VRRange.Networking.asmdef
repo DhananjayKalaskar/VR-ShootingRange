@@ -1,0 +1,24 @@
+{
+    "name": "VRRange.Networking",
+    "rootNamespace": "VRRange.Networking",
+    "references": [
+        "VRRange.Core",
+        "VRRange.Interaction",
+        "VRRange.Weapons",
+        "VRRange.Targets",
+        "Unity.Netcode.Runtime",
+        "Unity.Collections",
+        "Unity.Mathematics",
+        "Unity.InputSystem",
+        "Unity.Networking.Transport"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
